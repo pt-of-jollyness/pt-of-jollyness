@@ -18,7 +18,7 @@ you have TWO claims only ! (#_<-)
 
 [cloveredfields](https://github.com/cloveredfields) is pt of jollyness' directorfies (UU, MCYT) (>'-'<) ⁔⁔
 
-[Johnlennonsjoyfulnight](github.com/Johnlennonsjoyfulnight) is pt of jollyness' john lennon (￣y▽,￣)╭  ⁔⁔
+[Johnlennonsjoyfulnight](github.com//github.com/Johnlennonsjoyfulnight) is pt of jollyness' john lennon (￣y▽,￣)╭  ⁔⁔
 
 
 
