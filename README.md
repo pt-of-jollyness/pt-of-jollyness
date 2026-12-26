@@ -28,6 +28,8 @@ you have TWO claims only ! (#_<-)
 
  [antoneIIi](https://github.com/antoneIIi) is pt of jollyness' Kimi Antonelli (FORMULA 1) ヾ(•ω•`)o ⁔⁔
 
+[veiledhalo](https://github.com/veiledhalo) as pt of jollyness' sunday (HONKAI: STAR RAIL) (✿◡‿◡) ⁔⁔
+
 ##  $\color{#9f88aa}{\textsf{yumeship section}}$ !
 
  [sweetrollcosmo](https://github.com/sweetrollcosmo) is pt of jollyness' sprout yumeshipper (MIRRORSHARING AND HYPERSHARING) (^人^) ⁔⁔
