@@ -28,9 +28,13 @@ you have TWO claims only ! (#_<-)
 
  [antoneIIi](https://github.com/antoneIIi) is pt of jollyness' Kimi Antonelli (FORMULA 1) ヾ(•ω•`)o ⁔⁔
 
-[veiledhalo](https://github.com/veiledhalo) as pt of jollyness' sunday (HONKAI: STAR RAIL) (✿◡‿◡) ⁔⁔
+[veiledhalo](https://github.com/veiledhalo) is pt of jollyness' sunday (HONKAI: STAR RAIL) (✿◡‿◡) ⁔⁔
 
 [Pale-Garden](https://github.com.Pale-Garden) is pt of jollyness' Swight (MCYT) =￣ω￣= ⁔⁔
+
+[K1R5MM5N](https://github.com/K1R5MM5N) is pt of jollyness' Anya Butler (THE BODY) (*^▽^*) ⁔⁔
+
+[souparata](https://github.com/souparata) is pt of jollyness' saparata (MCYT) (❁´◡`❁) ⁔⁔
 
 ##  $\color{#9f88aa}{\textsf{yumeship section}}$ !
 
