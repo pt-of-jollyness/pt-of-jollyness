@@ -4,5 +4,6 @@
 ### nominate urself on my [atabook](https://pt-of-jollyness.atabook.org) *!*
 
 ## $\color{#ecbbea}{\textsf{CHARACTER SECTION}}$
+[planetlords](https://github.com/pianetlords) is pt of jollyness' planetlord =￣ω￣= ⁔⁔
 
 
