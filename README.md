@@ -5,6 +5,7 @@ you have TWO claims only ! (#_<-)
 ### nominate urself on my [atabook](https://pt-of-jollyness.atabook.org) *!*
 
 ## $\color{#ecbbea}{\textsf{CHARACTER SECTION}}$
+
 [planetlords](https://github.com/pianetlords) is pt of jollyness' planetlord (MCYT) =￣ω￣= ⁔⁔
 
 [sweetrollcosmo](https://github.com/sweetrollcosmo) is pt of jollyness' cosmo (DW) ヾ(≧▽≦*)o ⁔⁔
@@ -17,10 +18,12 @@ you have TWO claims only ! (#_<-)
 
 ##  $\color{#9f88aa}{\textsf{yumeship section}}$ !
 
+ [sweetrollcosmo](https://github.com/sweetrollcosmo) is pt of jollyness' sprout yumeshipper (MIRRORSHARING AND HYPERSHARING) (^人^) ⁔⁔
 
 
 ##  $\color{#eddce4}{\textsf{heavykin section }}$ !
 
 
 ## $\color{#dfcfe8}{\textsf{others section}}$ !
+
 [Luckybirdyx](https://github.com/Luckybirdyx) is pt of jollyness luckiest player (*^▽^*) ⁔⁔
