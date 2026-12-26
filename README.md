@@ -22,7 +22,9 @@ you have TWO claims only ! (#_<-)
 
 [cinnamonswirlhaze](https://github.com/cinnamonswirlhaze) is pt of jollyness' squiddo (MCYT) (^人^) ⁔⁔
 
+[mydeiirl](https://github.com/mydeiirl) is pt of jollyness' mydei (HONKAI: STAR RAIL) (●'◡'●) ⁔⁔
 
+[superintendentrex](https://github.com/superintendentrex) is pt of jollyness' rex (SILVER PALACE) (#_<-) ⁔⁔
 ##  $\color{#9f88aa}{\textsf{yumeship section}}$ !
 
  [sweetrollcosmo](https://github.com/sweetrollcosmo) is pt of jollyness' sprout yumeshipper (MIRRORSHARING AND HYPERSHARING) (^人^) ⁔⁔
