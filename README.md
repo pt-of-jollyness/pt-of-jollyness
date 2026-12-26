@@ -9,11 +9,11 @@
 
 
 
-##  $\color{#9f88aa}{\textsf{yumeship section}$ !
+##  $\color{#9f88aa}{\textsf{yumeship section}}$ !
 
 
 
 ##  $\color{#eddce4}{\textsf{heavykin section }}$ !
 
 
-## $\color{#9f88aa}{\textsf{others section}}$ !
+## $\color{#dfcfe8}{\textsf{others section}}$ !
