@@ -20,12 +20,13 @@ you have TWO claims only ! (#_<-)
 
 [Johnlennonsjoyfulnight](https://github.com/Johnlennonsjoyfulnight) is pt of jollyness' john lennon (￣y▽,￣)╭  ⁔⁔
 
+[cinnamonswirlhaze](https://github.com/cinnamonswirlhaze) is pt of jollyness' squiddo (MCYT) (^人^) ⁔⁔
 
 
 ##  $\color{#9f88aa}{\textsf{yumeship section}}$ !
 
  [sweetrollcosmo](https://github.com/sweetrollcosmo) is pt of jollyness' sprout yumeshipper (MIRRORSHARING AND HYPERSHARING) (^人^) ⁔⁔
-
+[cinnamonswirdhaze](https://github.com/cinnamonswirlhaze) is pt of jollyness' Wifies yumeshipper (the character itself !) (SWEET AND CANDY-SHARING)  ╰(*°▽°*)╯ ⁔⁔
 
 ##  $\color{#eddce4}{\textsf{heavykin section }}$ !
 
