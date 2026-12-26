@@ -10,7 +10,7 @@ you have TWO claims only ! (#_<-)
 
 [sweetrollcosmo](https://github.com/sweetrollcosmo) is pt of jollyness' cosmo (DW) ヾ(≧▽≦*)o ⁔⁔
 
-[coldifiedmc](https://github.com/coldifiedmc_) is pt of jollyness' coldified (MCYT) ╰(*°▽°*)╯ ⁔⁔
+[coldifiedmc](https://github.com/coldifiedmc) is pt of jollyness' coldified (MCYT) ╰(*°▽°*)╯ ⁔⁔
 
 [2099s](https://github.com/2099s) is pt of jollyness' Miguel O'Hara (MARVEL) ヾ(•ω•`)o ⁔⁔
 
