@@ -26,7 +26,7 @@ you have TWO claims only ! (#_<-)
 
 [superintendentrex](https://github.com/superintendentrex) is pt of jollyness' rex (SILVER PALACE) (#_<-) ⁔⁔
 
- [ntoneIIi](https://github.com/ntoneIIi) is pt of jollyness' Kimi Antonelli (FORMULA 1) ヾ(•ω•`)o ⁔⁔
+ [antoneIIi](https://github.com/antoneIIi) is pt of jollyness' Kimi Antonelli (FORMULA 1) ヾ(•ω•`)o ⁔⁔
 
 ##  $\color{#9f88aa}{\textsf{yumeship section}}$ !
 
