@@ -30,6 +30,8 @@ you have TWO claims only ! (#_<-)
 
 [veiledhalo](https://github.com/veiledhalo) as pt of jollyness' sunday (HONKAI: STAR RAIL) (✿◡‿◡) ⁔⁔
 
+[Pale-Garden](https://github.com.Pale-Garden) is pt of jollyness' Swight (MCYT) =￣ω￣= ⁔⁔
+
 ##  $\color{#9f88aa}{\textsf{yumeship section}}$ !
 
  [sweetrollcosmo](https://github.com/sweetrollcosmo) is pt of jollyness' sprout yumeshipper (MIRRORSHARING AND HYPERSHARING) (^人^) ⁔⁔
@@ -38,6 +40,7 @@ you have TWO claims only ! (#_<-)
 
 ##  $\color{#eddce4}{\textsf{heavykin section }}$ !
 
+[Pale-Garden](https://github.com/Pale-Garden) is pt of jollyness' heavykin of Conner (DETROIT: BECOME HUMAN) (^人^) ⁔⁔
 
 ## $\color{#dfcfe8}{\textsf{others section}}$ !
 
