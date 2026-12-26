@@ -14,7 +14,7 @@ you have TWO claims only ! (#_<-)
 
 [2099s](https://github.com/2099s) is pt of jollyness' Miguel O'Hara (MARVEL) ヾ(•ω•`)o ⁔⁔
 
-[Gatita-here](https://github.com/Gatita-here) is pt of jollyness GroxMC (MCYT) （＾－＾) ⁔⁔
+[Gatita-here](https://github.com/Gatita-here) is pt of jollyness' GroxMC (MCYT) （＾－＾) ⁔⁔
 
 ##  $\color{#9f88aa}{\textsf{yumeship section}}$ !
 
@@ -26,4 +26,4 @@ you have TWO claims only ! (#_<-)
 
 ## $\color{#dfcfe8}{\textsf{others section}}$ !
 
-[Luckybirdyx](https://github.com/Luckybirdyx) is pt of jollyness luckiest player (*^▽^*) ⁔⁔
+[Luckybirdyx](https://github.com/Luckybirdyx) is pt of jollyness' luckiest player (*^▽^*) ⁔⁔
