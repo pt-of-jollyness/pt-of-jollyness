@@ -6,10 +6,15 @@ you have TWO claims only ! (#_<-)
 
 ## $\color{#ecbbea}{\textsf{CHARACTER SECTION}}$
 [planetlords](https://github.com/pianetlords) is pt of jollyness' planetlord (MCYT) =￣ω￣= ⁔⁔
+
 [sweetrollcosmo](https://github.com/sweetrollcosmo) is pt of jollyness' cosmo (DW) ヾ(≧▽≦*)o ⁔⁔
+
 [2099s](https://github.com/2099s) is pt of jollyness' coldified (MCYT) ╰(*°▽°*)╯ ⁔⁔
+
 [2099s](https://github.com/2099s) is pt of jollyness' Miguel O'Hara (MARVEL) ヾ(•ω•`)o ⁔⁔
+
 [Gatita-here](https://github.com/Gatita-here) is pt of jollyness GroxMC (MCYT) （＾－＾) ⁔⁔
+
 ##  $\color{#9f88aa}{\textsf{yumeship section}}$ !
 
 
