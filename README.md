@@ -16,6 +16,12 @@ you have TWO claims only ! (#_<-)
 
 [Gatita-here](https://github.com/Gatita-here) is pt of jollyness' GroxMC (MCYT) （＾－＾) ⁔⁔
 
+[cloveredfields](https://github.com/cloveredfields) is pt of jollyness' directorfies (UU, MCYT) (>'-'<) ⁔⁔
+
+[Johnlennonsjoyfulnight](github.com/Johnlennonsjoyfulnight) is pt of jollyness' john lennon (￣y▽,￣)╭  ⁔⁔
+
+
+
 ##  $\color{#9f88aa}{\textsf{yumeship section}}$ !
 
  [sweetrollcosmo](https://github.com/sweetrollcosmo) is pt of jollyness' sprout yumeshipper (MIRRORSHARING AND HYPERSHARING) (^人^) ⁔⁔
