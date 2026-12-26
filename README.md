@@ -25,6 +25,9 @@ you have TWO claims only ! (#_<-)
 [mydeiirl](https://github.com/mydeiirl) is pt of jollyness' mydei (HONKAI: STAR RAIL) (●'◡'●) ⁔⁔
 
 [superintendentrex](https://github.com/superintendentrex) is pt of jollyness' rex (SILVER PALACE) (#_<-) ⁔⁔
+
+ [ntoneIIi](https://github.com/ntoneIIi) is pt of jollyness' Kimi Antonelli (FORMULA 1) ヾ(•ω•`)o ⁔⁔
+
 ##  $\color{#9f88aa}{\textsf{yumeship section}}$ !
 
  [sweetrollcosmo](https://github.com/sweetrollcosmo) is pt of jollyness' sprout yumeshipper (MIRRORSHARING AND HYPERSHARING) (^人^) ⁔⁔
