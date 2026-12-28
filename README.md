@@ -74,6 +74,12 @@ you have TWO claims only ! (#_<-)
 
 [leaveourlegacy](https://github.com/leaveourlegacy) is pt of jollyness' ivan (BAD THINGS) ヾ(≧▽≦*)o ⁔⁔
 
+[abiwuv](https://github.com/abiwuv) is pt's jollyness two (TPOT) (^人^) ⁔⁔
+
+[sanguinesilence](https://github.com/sanguinesilence) is pt of jollyness' blot (DW) (#_<-) ⁔⁔
+
+
+
 ##  $\color{#9f88aa}{\textsf{yumeship section}}$ !
 
  [sweetrollcosmo](https://github.com/sweetrollcosmo) is pt of jollyness' sprout yumeshipper (MIRRORSHARING AND HYPERSHARING) (^人^) ⁔⁔
@@ -81,6 +87,7 @@ you have TWO claims only ! (#_<-)
 [cinnamonswirdhaze](https://github.com/cinnamonswirlhaze) is pt of jollyness' Wifies yumeshipper (the character itself not the irl person !) (SWEET AND CANDY-SHARING)  ╰(*°▽°*)╯ ⁔⁔
 
 [pwppies](https://github.com/pwppies) is pt of jollyness' tree yumeshipper (VOIDSHARING) (BFDI) (#_<-) ⁔⁔
+
 
 
 ##  $\color{#eddce4}{\textsf{heavykin section }}$ !
@@ -94,6 +101,9 @@ you have TWO claims only ! (#_<-)
 [twottimey](https://github.com/twottimey) is pt of jollyness' heavykin of two time (FORSAKEN) ヾ(≧▽≦*)o ⁔⁔
 
 [Aspenolia](https://github.com/Aspenolia) is pt of jollyness' heavykin of azurewrath/aspen (FORSAKEN) =￣ω￣= ⁔⁔
+
+[sanguinesilence](https://github.com/sanguinesilence) is pt of jollyness' hvykin of blot (DW) (#_<-) ⁔⁔
+
 
 ## $\color{#dfcfe8}{\textsf{others section}}$ !
 
