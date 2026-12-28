@@ -54,14 +54,25 @@ you have TWO claims only ! (#_<-)
 
 [SC4TORCCIO](https://github.com/SC4TORCCIO) is pt of jollyness' Natalie scatorccio (YELLOW JACKETS) ╰(*°▽° )╯ ⁔⁔
 
- [saucebxsss](https://github.com/saucebxsss) is pt of jollyness' Katie B (QSMP) =￣ω￣= ⁔⁔
+[saucebxsss](https://github.com/saucebxsss) is pt of jollyness' Katie B (QSMP) =￣ω￣= ⁔⁔
 
 [iiknife](https://github.com/iiknife) is pt of jollyness' Wallter Brickstone (REGRETEVATOR) (^人^) ⁔⁔
 
- [sweetdovey](https://github.com/sweetdovey) is pt of jollyness' one (TPOT) (❁´◡`❁) ⁔⁔
+[sweetdovey](https://github.com/sweetdovey) is pt of jollyness' one (TPOT) (❁´◡`❁) ⁔⁔
 
- [gigglesnart](https://github.com/gigglesnart) is pt of jollyness' spokeishere (MCYT) ヾ(•ω•`)o ⁔⁔
+[gigglesnart](https://github.com/gigglesnart) is pt of jollyness' spokeishere (MCYT) ヾ(•ω•`)o ⁔⁔
 
+[KUJOHS](https://github.com/KUJOHS) is pt of jollyness' jolyne cujoh (JOJO'S BIZARRE ADVENTURE) ヾ(≧▽≦*)o ⁔⁔
+ 
+[KUJOHS](https://github.com/KUJOHS) is pt of jollyness' Floyd leech (TWISTED WONDERLAND) (#_<-) ⁔⁔
+
+[S0larSicle](https://github.com/S0larSicle) is pt of jollyness' heavykin of Ichimatsu Matsuno (OSOMATSU-SAN) (^人^) ⁔⁔
+
+[panacealove](https://github.com/panacealove) is pt of jollyness' ParrotX2 (MCYT) ヾ(•ω•`)o ⁔⁔
+
+[hauntwick](https://github.com/hauntwick) is pt of jollyness' soulvester (DW) ╰(*°▽° )╯ ⁔⁔
+
+[leaveourlegacy](https://github.com/leaveourlegacy) is pt of jollyness' ivan (BAD THINGS) ヾ(≧▽≦*)o ⁔⁔
 
 ##  $\color{#9f88aa}{\textsf{yumeship section}}$ !
 
@@ -89,3 +100,5 @@ you have TWO claims only ! (#_<-)
 [Luckybirdyx](https://github.com/Luckybirdyx) is pt of jollyness' luckiest player (*^▽^*) ⁔⁔
 
 [str4wb3rrym00nzz](https://github.com/str4wb3rrym00nzz) is pt of jollyness' scentedberry shipper (●'◡'●) ⁔⁔
+
+[S0larSicle](https://github.com/S0larSicle) is pt of jollyness' biggest Jerma985 fan (#_<-) ⁔⁔
