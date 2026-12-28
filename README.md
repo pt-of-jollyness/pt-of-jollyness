@@ -36,16 +36,56 @@ you have TWO claims only ! (#_<-)
 
 [souparata](https://github.com/souparata) is pt of jollyness' saparata (MCYT) (❁´◡`❁) ⁔⁔
 
+[twottimey](https://github.com/twottimey) is pt of jollyness' two time (FORSAKEN) ヾ(≧▽≦*)o ⁔⁔
+
+[MobIsmissingID](https://github.com/MobIsmissingID) is pt of jollyness' Yourmind/Mindmanlol954 (WONDERLAND.JAR) (●'◡'●) ⁔⁔
+
+[Aspenolia](https://github.com/Aspenolia) is pt of jollyness' azurewrath/aspen (FORSAKEN) =￣ω￣= ⁔⁔
+
+[bxlletsandbats](https://github.com/bxlletsandbats) is pt of jollyness' subspace (P!) (#_<-) ⁔⁔
+
+[xjUmpScArEx](https://github.com/xjUmpScArEx) is pt of jollyness' spectre (FORSAKEN) (^人^) ⁔⁔
+
+[Chemicalshot](https://github.com/Chemicalshot) is pt of jollyness' Wemmbu (MCYT) =￣ω￣= ⁔⁔
+
+[agitations](https://github.com/agitations) is pt of jollyness' Sidefall (MCYT) (>'-'<) ⁔⁔
+
+[Supreme-Angel](https://github.com/Supreme-Angel) is pt of jollyness' Gabriel (ULTRAKILL) ヾ(•ω•`)o ⁔⁔
+
+[SC4TORCCIO](https://github.com/SC4TORCCIO) is pt of jollyness' Natalie scatorccio (YELLOW JACKETS) ╰(*°▽° )╯ ⁔⁔
+
+ [saucebxsss](https://github.com/saucebxsss) is pt of jollyness' Katie B (QSMP) =￣ω￣= ⁔⁔
+
+[iiknife](https://github.com/iiknife) is pt of jollyness' Wallter Brickstone (REGRETEVATOR) (^人^) ⁔⁔
+
+ [sweetdovey](https://github.com/sweetdovey) is pt of jollyness' one (TPOT) (❁´◡`❁) ⁔⁔
+
+ [gigglesnart](https://github.com/gigglesnart) is pt of jollyness' spokeishere (MCYT) ヾ(•ω•`)o ⁔⁔
+
+
 ##  $\color{#9f88aa}{\textsf{yumeship section}}$ !
 
  [sweetrollcosmo](https://github.com/sweetrollcosmo) is pt of jollyness' sprout yumeshipper (MIRRORSHARING AND HYPERSHARING) (^人^) ⁔⁔
  
 [cinnamonswirdhaze](https://github.com/cinnamonswirlhaze) is pt of jollyness' Wifies yumeshipper (the character itself not the irl person !) (SWEET AND CANDY-SHARING)  ╰(*°▽°*)╯ ⁔⁔
 
+[pwppies](https://github.com/pwppies) is pt of jollyness' tree yumeshipper (VOIDSHARING) (BFDI) (#_<-) ⁔⁔
+
+
 ##  $\color{#eddce4}{\textsf{heavykin section }}$ !
 
 [Pale-Garden](https://github.com/Pale-Garden) is pt of jollyness' heavykin of Conner (DETROIT: BECOME HUMAN) (^人^) ⁔⁔
 
+[Chemicalshot](https://github.com/Chemicalshot) is pt of jollyness' heavykin of Wemmbu (MCYT) =￣ω￣= ⁔⁔
+
+[Supreme-Angel](https://github.com/Supreme-Angel) is pt of jollyness' heavykin of Gabriel (ULTRAKILL) ヾ(•ω•`)o ⁔⁔
+
+[twottimey](https://github.com/twottimey) is pt of jollyness' heavykin of two time (FORSAKEN) ヾ(≧▽≦*)o ⁔⁔
+
+[Aspenolia](https://github.com/Aspenolia) is pt of jollyness' heavykin of azurewrath/aspen (FORSAKEN) =￣ω￣= ⁔⁔
+
 ## $\color{#dfcfe8}{\textsf{others section}}$ !
 
 [Luckybirdyx](https://github.com/Luckybirdyx) is pt of jollyness' luckiest player (*^▽^*) ⁔⁔
+
+[str4wb3rrym00nzz](https://github.com/str4wb3rrym00nzz) is pt of jollyness' scentedberry shipper (●'◡'●) ⁔⁔
