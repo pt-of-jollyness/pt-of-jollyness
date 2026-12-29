@@ -10,8 +10,6 @@ you have TWO claims only ! (#_<-)
 
 [sweetrollcosmo](https://github.com/sweetrollcosmo) is pt of jollyness' cosmo (DW) ヾ(≧▽≦*)o ⁔⁔
 
-[coldifiedmc](https://github.com/coldifiedmc) is pt of jollyness' coldified (MCYT) ╰(*°▽°*)╯ ⁔⁔
-
 [2099s](https://github.com/2099s) is pt of jollyness' Miguel O'Hara (MARVEL) ヾ(•ω•`)o ⁔⁔
 
 [Gatita-here](https://github.com/Gatita-here) is pt of jollyness' GroxMC (MCYT) （＾－＾) ⁔⁔
@@ -57,8 +55,6 @@ you have TWO claims only ! (#_<-)
 [saucebxsss](https://github.com/saucebxsss) is pt of jollyness' Katie B (QSMP) =￣ω￣= ⁔⁔
 
 [iiknife](https://github.com/iiknife) is pt of jollyness' Wallter Brickstone (REGRETEVATOR) (^人^) ⁔⁔
-
-[sweetdovey](https://github.com/sweetdovey) is pt of jollyness' one (TPOT) (❁´◡`❁) ⁔⁔
 
 [gigglesnart](https://github.com/gigglesnart) is pt of jollyness' spokeishere (MCYT) ヾ(•ω•`)o ⁔⁔
 
