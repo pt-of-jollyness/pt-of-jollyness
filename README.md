@@ -74,7 +74,13 @@ you have TWO claims only ! (#_<-)
 
 [sanguinesilence](https://github.com/sanguinesilence) is pt of jollyness' blot (DW) (#_<-) ⁔⁔
 
+[pupvalite](https://github.com/pupvalite) is pt of jollyness' Astro novalite (DW) (^人^) ⁔⁔
 
+[grians-d0vecote](https://github.com/grians-d0vecote) is pt of jollyness' Grian (MCYT) ╰(*°▽° )╯ ⁔⁔
+
+[N0VALIT3](https://github.com/N0VALIT3) is pt of jollyness' Medkit (P!) =￣ω￣= ⁔⁔
+
+[liquidsmooth](https://github.com/Iiquidsmooth) is pt of jollyness' eggchan (MCYT) (✿◠‿◠) ⁔⁔
 
 ##  $\color{#9f88aa}{\textsf{yumeship section}}$ !
 
@@ -100,6 +106,7 @@ you have TWO claims only ! (#_<-)
 
 [sanguinesilence](https://github.com/sanguinesilence) is pt of jollyness' hvykin of blot (DW) (#_<-) ⁔⁔
 
+[grians-d0vecote](https://github.com/grians-d0vecote) is pt of jollyness' hvykin of Grian (MCYT) ╰(*°▽° )╯ ⁔⁔
 
 ## $\color{#dfcfe8}{\textsf{others section}}$ !
 
