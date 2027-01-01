@@ -24,7 +24,7 @@ you have TWO claims only ! (#_<-)
 
 [superintendentrex](https://github.com/superintendentrex) is pt of jollyness' rex (SILVER PALACE) (#_<-) ⁔⁔
 
- [antoneIIi](https://github.com/antoneIIi) is pt of jollyness' Kimi Antonelli (FORMULA 1) ヾ(•ω•`)o ⁔⁔
+[coldifiedmc](https://github.com/coldifiesmc) is pt of jollyness' coldified (❁´◡`❁) ⁔⁔
 
 [veiledhalo](https://github.com/veiledhalo) is pt of jollyness' sunday (HONKAI: STAR RAIL) (✿◡‿◡) ⁔⁔
 
@@ -64,12 +64,6 @@ you have TWO claims only ! (#_<-)
 
 [S0larSicle](https://github.com/S0larSicle) is pt of jollyness' heavykin of Ichimatsu Matsuno (OSOMATSU-SAN) (^人^) ⁔⁔
 
-[panacealove](https://github.com/panacealove) is pt of jollyness' ParrotX2 (MCYT) ヾ(•ω•`)o ⁔⁔
-
-[hauntwick](https://github.com/hauntwick) is pt of jollyness' soulvester (DW) ╰(*°▽° )╯ ⁔⁔
-
-[leaveourlegacy](https://github.com/leaveourlegacy) is pt of jollyness' ivan (BAD THINGS) ヾ(≧▽≦*)o ⁔⁔
-
 [abiwuv](https://github.com/abiwuv) is pt's jollyness two (TPOT) (^人^) ⁔⁔
 
 [sanguinesilence](https://github.com/sanguinesilence) is pt of jollyness' blot (DW) (#_<-) ⁔⁔
@@ -81,6 +75,10 @@ you have TWO claims only ! (#_<-)
 [N0VALIT3](https://github.com/N0VALIT3) is pt of jollyness' Medkit (P!) =￣ω￣= ⁔⁔
 
 [liquidsmooth](https://github.com/Iiquidsmooth) is pt of jollyness' eggchan (MCYT) (✿◠‿◠) ⁔⁔
+
+[sweetdovey](https://github.com/sweetdovery) is pt of jollyness' one (TPOT) =￣ω￣= ⁔⁔
+
+[coldifiedmc](https://github.com/coldifiedmc) is pt of jollyness' coldified (MCYT) (^人^) ⁔⁔
 
 ##  $\color{#9f88aa}{\textsf{yumeship section}}$ !
 
