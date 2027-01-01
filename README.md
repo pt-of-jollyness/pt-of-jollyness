@@ -76,7 +76,7 @@ you have TWO claims only ! (#_<-)
 
 [liquidsmooth](https://github.com/Iiquidsmooth) is pt of jollyness' eggchan (MCYT) (✿◠‿◠) ⁔⁔
 
-[sweetdovey](https://github.com/sweetdovery) is pt of jollyness' one (TPOT) =￣ω￣= ⁔⁔
+[sweetdovey](https://github.com/sweetdovey) is pt of jollyness' one (TPOT) =￣ω￣= ⁔⁔
 
 [coldifiedmc](https://github.com/coldifiedmc) is pt of jollyness' coldified (MCYT) (^人^) ⁔⁔
 
